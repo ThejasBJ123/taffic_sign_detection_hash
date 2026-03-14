@@ -1,0 +1,10 @@
+ultralytics
+streamlit
+opencv-python
+google-generativeai
+python-dotenv
+gTTS
+numpy
+pygame
+pillow
+
